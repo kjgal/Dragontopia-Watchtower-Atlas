@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" role="img" aria-label="Illustration of a watchtower and a distant flying dragon">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#4d4b45"/><stop offset="1" stop-color="#242624"/></linearGradient><linearGradient id="rock" x2=".7" y2="1"><stop stop-color="#b8a17a"/><stop offset="1" stop-color="#675a45"/></linearGradient><radialGradient id="glow"><stop stop-color="#ffd88e" stop-opacity=".95"/><stop offset="1" stop-color="#e9af56" stop-opacity="0"/></radialGradient><pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M1 2h1m7 6h1M4 10h1" stroke="#ccbd98" stroke-opacity=".18" stroke-width="1"/></pattern></defs>
+<rect width="280" height="160" fill="url(#sky)"/><circle cx="201" cy="38" r="27" fill="#c9ad79" opacity=".28"/>
+<path d="M0 103 34 69 54 78 83 51 100 71 120 65 155 99 186 78 206 94 240 63 280 92V160H0Z" fill="#4c514b"/>
+<path d="M0 114 32 97 46 103 72 87 93 112 131 97 162 112 202 91 233 111 280 95V160H0Z" fill="#343b36"/>
+<path d="M0 135 65 122 98 130 127 113 174 141 222 121 280 127V160H0Z" fill="#202724"/>
+<g fill="none" stroke="#b2a182" opacity=".28" stroke-width=".7"><path d="M0 119q45-13 87 0t82 1 111-3M0 145q60-17 100-4t77 3 103-5"/><path d="M13 35q24-10 43 1m-9 9q21-10 46 0m118 32q28-14 55-1"/></g>
+<path d="M143 30q20-18 39-8l12 12 14-4 10 7-17 4-9 9-19 0-7 11 0-14-14-8-17 4 7-9-10-2z" fill="#1f2523" stroke="#b5a280" stroke-width=".7"/><path d="M174 47q-11 12-25 7" fill="none" stroke="#242824" stroke-width="2"/>
+<path d="m218 160-11-20-10-3-3-16 7-10-3-16 10-8 6 17 13 6 7 21 10 10 8 19z" fill="url(#rock)" stroke="#403b31"/><path d="m219 158-1-36-8-11m21 39-4-21m-25-7-4 11" fill="none" stroke="#d0bb90" opacity=".55"/>
+<g stroke="#292820" stroke-linejoin="round"><path d="M207 110 211 50h15l6 60z" fill="#b7a27e" stroke-width="1.6"/><path d="M211 50 207 47l0-11 5-5 13 0 6 5v11l-5 3z" fill="#685944" stroke-width="1.4"/><path d="m205 36 14-20 14 20z" fill="#9a886a" stroke-width="1.6"/><path d="m209 46 20 0m-18 10 16 0m-15 13 15-2m-15 17h17m-18 12 19-2" fill="none" stroke="#796749"/><path d="M216 111V92q3-8 7 0v19" fill="#39372d"/><path d="M215 38h8v10h-8z" fill="#e5b46a"/></g>
+<circle cx="219" cy="43" r="25" fill="url(#glow)" opacity=".48"/><path d="m218 20 1-9 1 9" stroke="#e6c498" stroke-width="1.5"/><rect width="280" height="160" fill="url(#grain)"/>
+</svg>

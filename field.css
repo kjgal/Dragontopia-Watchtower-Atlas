@@ -1,0 +1,55 @@
+/* Field-atlas theme; keep the map close to the edge on small screens. */
+:root{--bg:#1b1b1a;--panel:#242420;--line:#535047;--muted:#bdb6a5;--gold:#c7a66c;--ink:#f3ead6;color-scheme:dark}
+body{background:#181917;color:var(--ink);font-size:16px}
+main{max-width:960px;margin:auto;padding:12px 8px 40px;min-width:0;container-type:inline-size}
+header{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;gap:5px;min-height:112px;border:1px solid #524c3d;border-radius:11px;padding:15px 12px;overflow:hidden;background:#2b2c28}
+header::before{content:'';position:absolute;inset:0 0 0 32%;background:url('field-header.svg') right center/auto 100% no-repeat;opacity:.94;z-index:-2}
+header::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#262721 0%,#262721ee 35%,#26272120 72%,transparent 100%);z-index:-1}
+header h1{font-family:Georgia,serif;font-size:clamp(24px,6vw,40px);line-height:1.05;letter-spacing:-.03em;color:#f2e7cc;max-width:74%;text-shadow:0 2px 8px #111}
+.eyebrow{color:#d4b681;font-size:10px;letter-spacing:.16em;font-weight:700}
+header .sub{font-size:13px;color:#e1d6bd;max-width:75%;line-height:1.35}
+.summary{background:#242420;border:1px solid #504c41;border-radius:10px;margin:10px 0 12px;padding:11px 12px}
+.summary-top{gap:5px}.count{font-family:Georgia,serif;font-size:22px;color:#e1c18c}
+.track{background:#151613;margin:9px 0 5px;height:5px}.track span{background:linear-gradient(90deg,#8f6c38,#e8bc6b)}
+#storageStatus{color:#b7af9d;font-size:12px}
+.region-selector{margin:0 0 10px}.region-selector label{display:none}.region-selector #region{display:none}
+.region-label{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#e2d3b3;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:0 3px 6px}
+.region-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;min-width:0;overflow:visible}
+.region-card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:left;min-width:0;min-height:78px;padding:7px 7px 6px;isolation:isolate;background:#2e3029;overflow:hidden;border:1px solid #5a574a;border-radius:8px;line-height:1.13}
+.region-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.76}
+.region-card::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#161816f7 0%,#161816b0 39%,transparent 100%);z-index:-1}
+.region-card .region-name{font-size:13px;font-weight:720;color:#fff0d3;text-shadow:0 1px 2px #000;overflow-wrap:anywhere}
+.region-card .region-count{font-size:11px;color:#f3dcad;margin-top:3px;font-variant-numeric:tabular-nums}
+.region-card[aria-pressed=true]{border:2px solid #e2bc75;box-shadow:0 0 0 1px #e2bc752e,inset 0 0 0 1px #151613;padding:6px 6px 5px}
+.region-meta{font-size:13px;margin:7px 3px 0;color:#c9bda3}
+.section-picker{padding:8px 9px 10px;border-bottom:1px solid #514c40;background:#24241e;min-width:0}
+.section-title{font-weight:700;font-size:13px;color:#d8c6a3;margin-bottom:6px}
+.section-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;min-width:0}
+.section-tab{min-height:46px;background:#2e2d26;border:1px solid #615745;border-radius:6px;line-height:1.2;font-size:13px;padding:6px;text-align:left;min-width:0;overflow-wrap:anywhere}
+.section-tab span{display:block;font-size:11px;color:#c5b99f;margin-top:3px}
+.section-tab[aria-pressed=true]{background:#645034;border-color:#d8b573;color:#fff0d3}.section-tab[aria-pressed=true] span{color:#f5e2bc}
+.filters{background:#22231e;border:1px solid #504b40;border-radius:8px;margin:8px 0;padding:3px}.filters button{font-size:14px;min-height:42px}
+.filters button[aria-pressed=true]{background:#5c4b34;color:#f4e5c6}
+#categoryWrap{padding:0 3px}select{background:#302f28;border-color:#5b5347;color:#eadfc7}
+.mapcard{border:1px solid #6a5b43;border-radius:9px;background:#24231e;box-shadow:0 3px 11px #0007;overflow:hidden}
+.maphead{padding:11px 10px 5px;gap:4px}.maphead strong{font-family:Georgia,serif;font-size:19px;color:#f0debd}.maphead span{color:#c5baa2;font-size:12px}
+.map-tools{padding:6px 9px 8px;background:#26251f}.map-tools .small{font-size:12px}
+.zoom button{background:#34312a;border-color:#675b47;color:#f2dfb9;min-height:44px;min-width:44px}.zoom button:last-child{font-size:13px}
+.mapview{background:#31352e;max-height:700px;border-top:1px solid #8d7651;border-bottom:1px solid #8d7651}
+.mapview.region-view{max-height:720px}
+.detail{padding:10px 11px;background:#302b21;border-top:0}.detail .coords{color:#e3c28a}.detail h3{color:#f2e7cd}
+.done-label input{accent-color:#dcab5e}
+.nearby button{color:#f2dfb9;background:#373126;border-color:#6c5d46;min-height:44px}
+.legend{background:#25251f;color:#c4bca9;font-size:12px;padding:8px 10px;gap:6px 10px}.legend .beacon{color:#ffc975;font-weight:700}
+.sectiontitle{margin:15px 3px 5px}.sectiontitle h2{font-family:Georgia,serif;color:#efe1c4;font-size:21px}.region-progress{color:#d8b57a;margin:0 3px 9px;font-size:14px}.search{background:#292821;border-color:#514b3e;border-radius:8px;margin-bottom:9px}
+.group{background:#24241f;border-color:#4f493f;border-radius:8px;margin:9px 0 12px}.group-title{background:#333029;color:#e7d9bd;padding:9px 10px}.group-title span{color:#d8b57a}
+.entry{border-color:#4a4539;padding:9px 10px;grid-template-columns:minmax(0,1fr) auto;gap:3px 9px;min-width:0}
+.entry-name{color:#f0e5ce}.entry-coord{color:#bfb39d;font-size:13px}
+.entry.completed .entry-name{color:#ffc878}.entry.completed{background:#302a1e}
+.entry button{color:#debe87;background:#2e2a22;border-color:#5c4e36;font-size:13px;min-height:42px;padding:5px 10px;grid-column:1/-1}
+.footer{color:#ada38f;padding:0 3px}.footer a{color:#d8b57a}.small{color:#bdb39f}
+@container (min-width:610px){.region-cards{grid-template-columns:repeat(6,minmax(0,1fr))}.region-card{min-height:94px}.region-card .region-name{font-size:14px}.section-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.entry{grid-template-columns:minmax(0,1fr) auto auto}.entry button{grid-column:auto}.region-label{font-size:14px}header{min-height:130px}header h1{font-size:39px}}
+@container (max-width:355px){.region-card{min-height:74px}.region-card .region-name{font-size:12px}header h1{font-size:24px}.summary-top .small{font-size:12px}.section-tab{font-size:12px}.maphead strong{font-size:18px}}
+[hidden]{display:none!important}
+
+.maphead{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px}.region-back{min-height:44px;border-color:#5e5344;background:#302d25;color:#e5c58b;font-size:13px;padding:5px 10px}.maphead strong{overflow-wrap:anywhere}.region-selector{scroll-margin-top:12px}

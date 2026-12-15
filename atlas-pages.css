@@ -1,0 +1,67 @@
+/* A tactile cover and a compact, separate reading page. */
+:root{--gold:#d5b477;--ink:#f3e8d0;--muted:#c7bca7;--line:#514a3c;--panel:#292923;--bg:#1c1d1a}
+body{background:#1b1c19;color:var(--ink);min-height:100svh}
+body.cover-screen{background-color:#292a25;background-image:radial-gradient(ellipse at 48% 43%,transparent 12%,#10120e44 100%),url('atlas-paper.svg');background-size:100% 100%,960px 900px;background-position:center top,center top;background-attachment:fixed}
+body.reading-screen{background:#1b1c19 url('atlas-paper.svg') left top/1440px 1350px}
+main{max-width:960px;padding:10px 8px 32px;min-width:0}
+#cover{max-width:720px;margin:0 auto;min-width:0;padding:4px 6px 16px}
+#cover header{min-height:155px;padding:18px 15px;border-radius:6px;border:1px solid #746247;box-shadow:inset 0 0 0 3px #191a1670,0 6px 18px #0004;background:#2b3028}
+#cover header:before{inset:0 0 0 12%;background-size:auto 100%}
+#cover header:after{background:linear-gradient(90deg,#282a22 0%,#282a22dd 29%,#282a2288 49%,transparent 81%)}
+#cover header h1{max-width:81%;font-size:clamp(25px,7vw,40px);line-height:1.07;letter-spacing:-.025em}
+#cover header .eyebrow{font-size:10px;letter-spacing:.13em}
+#cover header .sub{font-family:Georgia,serif;font-style:italic;font-size:14px;color:#d8c6a3}
+#cover .summary{background:#292a23d9;border-color:#5e5441;border-radius:6px;margin:11px 0 20px;padding:10px 12px}
+#cover .summary .small{font-size:12px}
+#cover .count{font-size:23px;color:#ead3a6}
+#cover .region-label{font-size:13px;text-transform:uppercase;letter-spacing:.12em;padding:0 0 8px;border-bottom:1px solid #7d6b4d;margin-bottom:9px}
+#cover .region-label .small{font-size:11px;text-transform:none;letter-spacing:normal}
+#cover .region-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;overflow:visible;min-width:0}
+#cover .region-card{min-height:126px;padding:9px;border:1px solid #8d7957;border-radius:5px;background:#36382d;box-shadow:0 3px 8px #07090685,inset 0 0 0 2px #1b211984;overflow:hidden}
+#cover .region-card:last-child{grid-column:1/-1;min-height:108px}
+#cover .region-card img{opacity:.98;object-fit:cover}
+#cover .region-card::after{background:linear-gradient(0deg,#11140fee 0%,#171b13aa 48%,#17201c00 86%)}
+#cover .region-card .region-name{font-family:Georgia,serif;font-size:19px;line-height:1.04;font-weight:700;color:#fff0d1;max-width:100%;text-shadow:0 2px 4px #000}
+#cover .region-card .region-count{font-size:12px;margin-top:5px;color:#efd1a0}
+#cover .region-card .realm-tag{position:absolute;top:6px;left:7px;background:#20251ddd;border:1px solid #b8a57474;letter-spacing:.05em;font-size:10px;font-weight:700;color:#ebdbba;border-radius:2px;padding:3px 5px}
+#cover .region-card .realm-progress{display:block;width:100%;height:3px;background:#ffffff25;margin-top:6px;overflow:hidden;border-radius:2px}
+#cover .region-card .realm-progress i{display:block;height:100%;background:#edb661}
+#cover .region-card:last-child .region-name{font-size:21px}
+#cover .region-card:hover,#cover .region-card:focus-visible{border-color:#e3c185;box-shadow:0 0 0 1px #e3c185}
+.world-link{display:grid;align-items:center;grid-template-columns:52px minmax(0,1fr) auto;gap:10px;min-height:62px;width:100%;text-align:left;padding:6px 10px 6px 6px;border:1px solid #756447;border-radius:5px;background:#272921dd;color:#ebd2a4;font:700 15px system-ui;margin-top:10px;overflow:hidden}
+.world-link img{width:52px;height:45px;border-radius:3px;object-fit:cover;border:1px solid #a18b5a}
+.world-link small{display:block;font-size:11px;font-weight:400;color:#c8bea8;margin-top:3px;overflow-wrap:anywhere}
+.world-chevron{font-size:25px;font-weight:400}
+.cover-note{font-size:11px;color:#bfb5a0;text-align:center;margin-top:15px;line-height:1.4}
+#mapPage{min-width:0}
+.page-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 3px;margin:0 0 5px;min-width:0}
+.region-back{font:650 14px system-ui;background:#302c24;border:1px solid #7b6749;color:#f2d6a6;min-height:44px;padding:7px 13px;border-radius:5px;white-space:nowrap}
+.page-kicker{color:#bca986;letter-spacing:.13em;font-size:10px;text-align:right;min-width:0}
+.region-heading{padding:3px 3px 10px;min-width:0}
+.region-heading h1{font:700 clamp(25px,6vw,38px)/1.1 Georgia,serif;letter-spacing:-.02em;color:#f0e1c3;overflow-wrap:anywhere}
+.region-heading .region-meta{font-size:13px;color:#d7b67d;margin:5px 0 0}
+#mapPage .mapcard{border-radius:6px;border-color:#887150;box-shadow:0 3px 10px #0006}
+#mapPage .section-picker{padding:9px 9px 8px;background:#2a2923;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px;border:0}
+.section-picker .section-title{font-size:12px;font-weight:600;margin:0;white-space:nowrap;color:#c3b18f}
+.select-shell{position:relative;min-width:0}
+.select-shell:after{content:'▾';position:absolute;right:12px;top:50%;transform:translateY(-50%);color:#e3c085;pointer-events:none;font-size:17px}
+#sectionSelect{appearance:none;min-height:44px;width:100%;min-width:0;margin:0;background:#3b3529;color:#f1dfbd;font:650 14px system-ui;padding:9px 29px 9px 10px;border-color:#8e764d;border-radius:5px;text-overflow:ellipsis}
+#mapPage .map-tools{padding:5px 9px 7px;border-top:1px solid #514736;background:#23241f}
+#mapPage .zoom button{min-width:40px;min-height:40px;border-radius:5px}
+#mapPage .legend{padding:7px 9px;gap:4px 8px;font-size:11px}
+#mapPage .region-progress{font-size:13px}
+#mapPage .sectiontitle{margin-top:12px}
+#mapPage .filters{margin-top:6px}
+#mapPage .entry{gap:3px 9px;min-width:0}
+#mapPage .category-label{font-size:12px}
+#mapPage select#category{margin-bottom:6px}
+@container (min-width:610px){#cover{padding:8px 14px 20px}#cover header{min-height:180px}#cover header h1{font-size:42px}#cover .region-card{min-height:180px;padding:14px}#cover .region-card:last-child{min-height:145px}#cover .region-card .region-name{font-size:25px}#cover .region-card .region-count{font-size:14px}#cover .region-card .realm-tag{font-size:12px}#mapPage .region-heading{padding-left:10px}#mapPage .mapview{max-height:710px}}
+@container (max-width:355px){#cover{padding:3px 3px 15px}#cover header{min-height:143px}#cover .region-card{min-height:116px}#cover .region-card .region-name{font-size:18px}#cover .region-card:last-child{min-height:102px}#mapPage .section-picker{grid-template-columns:minmax(0,1fr)}#mapPage .section-title{display:none}}
+#mapPage:not(.world-page) .legend span:not(.beacon){display:none}
+#mapPage:not(.world-page) .legend::before{content:'● Numbered watchtower';color:#eee0bd}
+#mapPage:not(.world-page) .legend{justify-content:space-between;align-items:center;font-size:12px;gap:4px 8px}
+/* On the map reading page the paper texture recedes behind the terrain. */
+body.reading-screen{background-image:linear-gradient(#1b1c19b5,#1b1c19b5),url('atlas-paper.svg');background-size:100% 100%,1440px 1350px;background-position:center,left top;background-repeat:no-repeat,repeat}
+@media(max-width:600px){body.cover-screen{background-size:100% 100%,100% 100%;background-repeat:no-repeat;background-attachment:scroll}body.reading-screen{background-size:100% 100%,100% 100%;background-repeat:no-repeat;background-attachment:scroll}}
+/* Match the 360px preview to real compact mobile typography. */
+@container (max-width:355px){#cover header h1{font-size:27px;max-width:80%}#cover header .eyebrow{font-size:10px;letter-spacing:.075em}#mapPage .region-heading h1{font-size:27px}}
