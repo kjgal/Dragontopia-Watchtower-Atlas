@@ -343,8 +343,8 @@ const LOCATIONS = [
   {
     "id": "t32",
     "name": "Watchtower #32",
-    "lat": 14.7,
-    "lon": 57.9,
+    "lat": 15.0,
+    "lon": 54.7,
     "region": "Stormspire Crags",
     "kind": "Watchtower",
     "crystal": "Electric",
